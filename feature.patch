@@ -174,3 +174,29 @@ index 867cc96..d272b29 100644
      }
  
      func makeUIView(context: Context) -> ProbeView {
+diff --git a/src/ios/Agent/Chat/AIChatViewModel+RequestBudget.swift b/src/ios/Agent/Chat/AIChatViewModel+RequestBudget.swift
+index 45a3551..6df4d13 100644
+--- a/src/ios/Agent/Chat/AIChatViewModel+RequestBudget.swift
++++ b/src/ios/Agent/Chat/AIChatViewModel+RequestBudget.swift
+@@ -511,7 +511,9 @@ extension AIChatViewModel {
+     /// FileProvider extension. Keep ONLY user-facing subdirs (shared, skills,
+     /// memory) here — anything else leaks into "On My iPhone → Minis".
+     nonisolated static var minisAppGroupRoot: URL {
+-        AppDirectories.appGroupContainer(SharedContainerStore.appGroupID)!
++        // COMPAT-V17: appGroupContainer returns nil on SideStore free resign (no App Group provisioned)
++        (AppDirectories.appGroupContainer(SharedContainerStore.appGroupID)
++            ?? FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0])
+             .appendingPathComponent("MinisFileProvider", isDirectory: true)
+     }
+ 
+@@ -519,7 +521,9 @@ extension AIChatViewModel {
+     /// to iOS Files (mounted-folders.json, FileProvider extension logs, etc).
+     /// Sibling of `minisAppGroupRoot` inside the same App Group container.
+     nonisolated static var minisConfigRoot: URL {
+-        let url = AppDirectories.appGroupContainer(SharedContainerStore.appGroupID)!
++        // COMPAT-V17: same fallback as minisAppGroupRoot (nil container on free resign)
++        let url = (AppDirectories.appGroupContainer(SharedContainerStore.appGroupID)
++            ?? FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0])
+             .appendingPathComponent("MinisConfig", isDirectory: true)
+         try? FileManager.default.createDirectory(at: url, withIntermediateDirectories: true)
+         return url
