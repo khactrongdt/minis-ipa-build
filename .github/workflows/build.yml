@@ -32,6 +32,9 @@ jobs:
       - name: Apply feature patch (tolerant per-file)
         run: python3 apply_patch.py
 
+      - name: Apply app-group fallback (sideload survival)
+        run: python3 patch_appgroup.py app
+
       - name: Normalise script modes
         run: |
           cd app
