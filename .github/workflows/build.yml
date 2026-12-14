@@ -30,7 +30,7 @@ jobs:
           cd ..
 
       - name: Apply feature patch (tolerant per-file)
-        run: echo "SKIP feature.patch (base mismatch) - v16 compat layer will be applied per-error"
+        run: python3 apply_patch.py
 
       - name: Normalise script modes
         run: |
