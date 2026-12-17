@@ -55,6 +55,8 @@ jobs:
           grep -c '"vi" :' app/src/ios/Localizable.xcstrings || true
       - name: Apply app-group fallback (sideload survival)
         run: python3 patch_appgroup.py app
+      - name: Apply debug-tools unlock (v18)
+        run: python3 patch_debug.py app
 
       - name: Normalise script modes
         run: |
