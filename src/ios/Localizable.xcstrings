@@ -845,7 +845,22 @@
         }
       }
     },
-    "#%lld": {},
+    "#%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "#%lld"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "#%lld"
+          }
+        }
+      }
+    },
     "#%lld: %@": {
       "localizations": {
         "ar": {
@@ -11949,6 +11964,12 @@
             "value": "%lld"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12052,6 +12073,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld"
@@ -20858,6 +20885,12 @@
             "value": "%lld%%"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20961,6 +20994,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld%%"
@@ -21618,6 +21657,12 @@
             "value": "%lldK"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldK"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21721,6 +21766,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldK"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "%lldK"
@@ -24622,6 +24673,12 @@
             "value": "1 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24725,6 +24782,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "1 MB"
@@ -27292,6 +27355,12 @@
             "value": "10 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27395,6 +27464,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "10 MB"
@@ -27588,6 +27663,12 @@
             "value": "100 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27691,6 +27772,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "100 MB"
@@ -27992,6 +28079,12 @@
             "value": "16 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28095,6 +28188,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "16 MB"
@@ -28551,6 +28650,12 @@
             "value": "256 KB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "256 KB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28654,6 +28759,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "256 KB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "256 KB"
@@ -29287,6 +29398,12 @@
             "value": "4 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29390,6 +29507,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "4 MB"
@@ -29536,6 +29659,12 @@
             "value": "5 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29639,6 +29768,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "5 MB"
@@ -29832,6 +29967,12 @@
             "value": "50 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "50 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29940,6 +30081,12 @@
             "value": "50 MB"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "50 MB"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -29969,6 +30116,12 @@
           }
         },
         "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "500 MB"
+          }
+        },
+        "en": {
           "stringUnit": {
             "state": "translated",
             "value": "500 MB"
@@ -30082,6 +30235,12 @@
             "value": "500 MB"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "500 MB"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -30111,6 +30270,12 @@
           }
         },
         "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "512 KB"
+          }
+        },
+        "en": {
           "stringUnit": {
             "state": "translated",
             "value": "512 KB"
@@ -30219,6 +30384,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "512 KB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "512 KB"
@@ -30413,6 +30584,12 @@
             "value": "64 MB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "64 MB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30516,6 +30693,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "64 MB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "64 MB"
@@ -32369,6 +32552,12 @@
             "value": "Eine Gruppe namens „%@“ existiert bereits. Wähle einen anderen Namen oder verschiebe die Chats dieser Gruppe dorthin."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A group named “%@” already exists. Choose a different name, or move this group's chats into it."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32475,6 +32664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şu adda bir grup zaten var: “%@”. Farklı bir ad seçin ya da bu grubun sohbetlerini oraya taşıyın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhóm tên “%@” đã tồn tại. Chọn tên khác, hoặc chuyển các cuộc trò chuyện của nhóm này vào đó."
           }
         },
         "zh-Hans": {
@@ -34932,7 +35127,22 @@
         }
       }
     },
-    "AOJIT": {},
+    "AOJIT": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AOJIT"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AOJIT"
+          }
+        }
+      }
+    },
     "AOJIT Optimization": {
       "extractionState": "manual",
       "localizations": {
@@ -36101,6 +36311,12 @@
             "value": "API-Schlüssel wiederhergestellt"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API keys restored"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36207,6 +36423,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "API anahtarları geri yüklendi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục API key"
           }
         },
         "zh-Hans": {
@@ -49954,6 +50176,12 @@
             "value": "Alibaba Bailian"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alibaba Bailian"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -50057,6 +50285,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alibaba Bailian"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Alibaba Bailian"
@@ -53965,6 +54199,12 @@
             "value": "Bereits aktuell"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already up to date"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -54071,6 +54311,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zaten güncel"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã cập nhật"
           }
         },
         "zh-Hans": {
@@ -56273,6 +56519,12 @@
             "value": "Eine http(s)-Redirect-URI muss localhost verwenden, z. B. %@."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An http(s) Redirect URI must use localhost, e.g. %@."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -56379,6 +56631,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "http(s) Redirect URI localhost kullanmalı, ör. %@."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redirect URI http(s) phải dùng localhost, ví dụ %@."
           }
         },
         "zh-Hans": {
@@ -60514,6 +60772,12 @@
             "value": "Argumente bei der Übertragung abgeschnitten — das Ergebnis ist möglicherweise unvollständig"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arguments truncated in transit — result may be incomplete"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -60620,6 +60884,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Argümanlar aktarımda kesildi — sonuç eksik olabilir"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đối số bị cắt khi truyền — kết quả có thể không đầy đủ"
           }
         },
         "zh-Hans": {
@@ -64330,6 +64600,12 @@
             "value": "Autorisierung"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -64438,6 +64714,12 @@
             "value": "Yetkilendirme"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ủy quyền"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -64471,6 +64753,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Autorisierungs-Endpunkt (https://…/authorize)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization Endpoint (https://…/authorize)"
           }
         },
         "es": {
@@ -64581,6 +64869,12 @@
             "value": "Yetkilendirme Uç Noktası (https://…/authorize)"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization Endpoint (https://…/authorize)"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -64614,6 +64908,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Der Autorisierungs-Endpunkt muss eine gültige https-URL sein."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization Endpoint must be a valid https URL."
           }
         },
         "es": {
@@ -64724,6 +65024,12 @@
             "value": "Yetkilendirme Uç Noktası geçerli bir https URL'si olmalı."
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization Endpoint phải là URL https hợp lệ."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -64756,6 +65062,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Autorisierung fehlgeschlagen: %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization failed: %@"
           }
         },
         "es": {
@@ -64866,6 +65178,12 @@
             "value": "Yetkilendirme başarısız: %@"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ủy quyền thất bại: %@"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -64964,6 +65282,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Die Autorisierung wurde abgebrochen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorization was cancelled."
           }
         },
         "es": {
@@ -65072,6 +65396,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yetkilendirme iptal edildi."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã huỷ ủy quyền."
           }
         },
         "zh-Hans": {
@@ -65263,6 +65593,12 @@
             "value": "Autorisieren…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authorize…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -65369,6 +65705,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yetkilendir…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ủy quyền…"
           }
         },
         "zh-Hans": {
@@ -71643,6 +71985,12 @@
             "value": "Sicherung bereit"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup Ready"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -71749,6 +72097,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yedek Hazır"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản sao lưu sẵn sàng"
           }
         },
         "zh-Hans": {
@@ -75819,6 +76173,12 @@
             "value": "Blockiert: Argumente wurden bei der Übertragung abgeschnitten"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocked: arguments were truncated in transit"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -75925,6 +76285,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Engellendi: argümanlar aktarım sırasında kesildi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã chặn: đối số bị cắt khi truyền"
           }
         },
         "zh-Hans": {
@@ -86718,6 +87084,12 @@
             "value": "Chats"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chats"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -86824,6 +87196,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sohbetler"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuộc trò chuyện"
           }
         },
         "zh-Hans": {
@@ -87015,6 +87393,12 @@
             "value": "„Chats“ umfasst jede Datei in jeder Unterhaltung, nicht nur die Nachrichten."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chats includes every file in each conversation, not just the messages."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -87121,6 +87505,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sohbetler, yalnızca mesajları değil her sohbetteki tüm dosyaları kapsar."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuộc trò chuyện bao gồm mọi file trong mỗi hội thoại, không chỉ tin nhắn."
           }
         },
         "zh-Hans": {
@@ -89777,6 +90167,12 @@
             "value": "Sicherungsdatei wählen…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Backup File…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -89883,6 +90279,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yedek Dosyası Seç…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn file sao lưu…"
           }
         },
         "zh-Hans": {
@@ -91312,6 +91714,12 @@
             "value": "Sprachmodell wählen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Voice Model"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -91418,6 +91826,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ses Modeli Seç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn model giọng nói"
           }
         },
         "zh-Hans": {
@@ -91610,6 +92024,12 @@
             "value": "Andere Datei wählen…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a Different File…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -91716,6 +92136,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Farklı Bir Dosya Seç…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn file khác…"
           }
         },
         "zh-Hans": {
@@ -99901,6 +100327,12 @@
             "value": "Client-ID"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client ID"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -100009,6 +100441,12 @@
             "value": "Client ID"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client ID"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -100042,6 +100480,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Client-ID ist erforderlich."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client ID is required."
           }
         },
         "es": {
@@ -100152,6 +100596,12 @@
             "value": "Client ID gereklidir."
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần nhập Client ID."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -100182,6 +100632,12 @@
           }
         },
         "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client Secret (optional)"
+          }
+        },
+        "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Client Secret (optional)"
@@ -100293,6 +100749,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Client Secret (isteğe bağlı)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client Secret (không bắt buộc)"
           }
         },
         "zh-Hans": {
@@ -106572,6 +107034,12 @@
             "value": "Passphrase bestätigen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm passphrase"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -106678,6 +107146,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parolayı onaylayın"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xác nhận cụm mật khẩu"
           }
         },
         "zh-Hans": {
@@ -108445,6 +108919,12 @@
             "value": "Kontaktiere Kimi…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contacting Kimi…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -108551,6 +109031,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kimi'ye bağlanılıyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang kết nối Kimi…"
           }
         },
         "zh-Hans": {
@@ -119847,6 +120333,12 @@
             "value": "Transkript mit KI korrigieren"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correct transcript with AI"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -119953,6 +120445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deşifreyi AI ile düzelt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sửa bản ghi bằng AI"
           }
         },
         "zh-Hans": {
@@ -120514,6 +121012,12 @@
             "value": "Die Autorisierungs-URL konnte nicht erstellt werden."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not build the authorization URL."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -120620,6 +121124,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yetkilendirme URL'si oluşturulamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tạo được URL ủy quyền."
           }
         },
         "zh-Hans": {
@@ -121268,6 +121778,12 @@
             "value": "Die Autorisierungsseite konnte nicht angezeigt werden."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not present the authorization page."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -121374,6 +121890,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yetkilendirme sayfası gösterilemedi."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không hiển thị được trang ủy quyền."
           }
         },
         "zh-Hans": {
@@ -125302,6 +125824,12 @@
             "value": "Gruppe aus Modellen erstellen…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create group from models…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -125408,6 +125936,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modellerden grup oluştur…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tạo nhóm từ model…"
           }
         },
         "zh-Hans": {
@@ -125574,6 +126108,12 @@
             "value": "Erstellt"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -125680,6 +126220,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Oluşturulma"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tạo"
           }
         },
         "zh-Hans": {
@@ -151102,6 +151648,12 @@
             "value": "Doubao (Volcano)"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doubao (Volcano)"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -151210,6 +151762,12 @@
             "value": "Doubao (Volcano)"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doubao (Volcano)"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -151244,6 +151802,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zum Bearbeiten doppeltippen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Double-tap text to edit"
           }
         },
         "es": {
@@ -151352,6 +151916,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Düzenlemek için metne iki kez dokunun"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhấn đúp vào chữ để sửa"
           }
         },
         "zh-Hans": {
@@ -152192,6 +152762,12 @@
             "value": "Downloads"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloads"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -152298,6 +152874,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "İndirilenler"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải xuống"
           }
         },
         "zh-Hans": {
@@ -161152,6 +161734,12 @@
             "value": "Verschlüsselt"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encrypted"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -161260,6 +161848,12 @@
             "value": "Şifrelenmiş"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã mã hoá"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -161292,6 +161886,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verschlüsselung"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encryption"
           }
         },
         "es": {
@@ -161400,6 +162000,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şifreleme"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã hoá"
           }
         },
         "zh-Hans": {
@@ -167754,6 +168360,12 @@
             "value": "Ausgeschlossen (Größenlimit)"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluded (size limit)"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -167862,6 +168474,12 @@
             "value": "Hariç tutuldu (boyut sınırı)"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loại trừ (giới hạn dung lượng)"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -167894,6 +168512,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ausgeschlossen (zu groß)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluded (too large)"
           }
         },
         "es": {
@@ -168002,6 +168626,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dışarıda bırakıldı (çok büyük)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loại trừ (quá lớn)"
           }
         },
         "zh-Hans": {
@@ -175016,6 +175646,12 @@
             "value": "FB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -175119,6 +175755,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "FB"
@@ -189141,6 +189783,12 @@
             "value": "Von"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -189247,6 +189895,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kaynak"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ"
           }
         },
         "zh-Hans": {
@@ -194997,6 +195651,12 @@
             "value": "HTTP"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -195100,6 +195760,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "HTTP"
@@ -199302,6 +199968,12 @@
             "value": "⌫ halten, um alles zu löschen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold ⌫ to clear all"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -199408,6 +200080,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tümünü silmek için ⌫ tuşunu basılı tutun"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ ⌫ để xoá tất cả"
           }
         },
         "zh-Hans": {
@@ -207876,6 +208554,12 @@
             "value": "Inhalt"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -207982,6 +208666,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dahil Et"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bao gồm"
           }
         },
         "zh-Hans": {
@@ -215102,6 +215792,12 @@
             "value": "Aktuellen Fortschritt behalten"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Current Progress"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -215208,6 +215904,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geçerli İlerlemeyi Koru"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ tiến trình hiện tại"
           }
         },
         "zh-Hans": {
@@ -217343,6 +218045,12 @@
             "value": "Kimi-Code-Anmeldung"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kimi Code Login"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -217449,6 +218157,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kimi Code Girişi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập Kimi Code"
           }
         },
         "zh-Hans": {
@@ -217639,6 +218353,12 @@
             "value": "LB"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LB"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -217742,6 +218462,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LB"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "LB"
@@ -226911,6 +227637,12 @@
             "value": "Höre zu…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listening…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -227017,6 +227749,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dinleniyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang nghe…"
           }
         },
         "zh-Hans": {
@@ -233205,6 +233943,12 @@
             "value": "Zum Einsetzen gedrückt halten"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Long press to paste"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -233311,6 +234055,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yapıştırmak için basılı tutun"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhấn giữ để dán"
           }
         },
         "zh-Hans": {
@@ -233907,7 +234657,22 @@
         }
       }
     },
-    "Loop %lld": {},
+    "Loop %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loop %lld"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vòng lặp %lld"
+          }
+        }
+      }
+    },
     "Low": {
       "localizations": {
         "ar": {
@@ -234547,6 +235312,12 @@
             "value": "MCP-Server"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP Servers"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -234653,6 +235424,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "MCP Sunucuları"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máy chủ MCP"
           }
         },
         "zh-Hans": {
@@ -239583,6 +240360,12 @@
             "value": "Memory & Soul"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memory & Soul"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -239689,6 +240472,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hafıza ve Soul"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ nhớ & Linh hồn"
           }
         },
         "zh-Hans": {
@@ -265533,6 +266322,12 @@
             "value": "Nein"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -265639,6 +266434,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hayır"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không"
           }
         },
         "zh-Hans": {
@@ -271553,6 +272354,12 @@
             "value": "Keine Downloads"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No downloads"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -271659,6 +272466,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "İndirilen yok"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa tải gì"
           }
         },
         "zh-Hans": {
@@ -281171,6 +281984,12 @@
             "value": "Nicht autorisiert"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not authorized"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -281277,6 +282096,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yetkilendirilmedi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa ủy quyền"
           }
         },
         "zh-Hans": {
@@ -293317,6 +294142,12 @@
             "value": "Bestätigungsseite öffnen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open verification page"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -293423,6 +294254,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Doğrulama sayfasını aç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở trang xác minh"
           }
         },
         "zh-Hans": {
@@ -301549,6 +302386,12 @@
             "value": "Passphrase"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passphrase"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -301655,6 +302498,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parola"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cụm mật khẩu"
           }
         },
         "zh-Hans": {
@@ -302001,6 +302850,12 @@
             "value": "Passwort"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -302107,6 +302962,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parola"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mật khẩu"
           }
         },
         "zh-Hans": {
@@ -304544,6 +305405,12 @@
             "value": "Pausiert — Minis erneut öffnen, um fortzufahren"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paused — reopen Minis to continue"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -304650,6 +305517,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Duraklatıldı — sürdürmek için Minis'i yeniden açın"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tạm dừng — mở lại Minis để tiếp tục"
           }
         },
         "zh-Hans": {
@@ -307746,6 +308619,12 @@
             "value": "Wähle eine .minisbak-Datei aus „Dateien“, iCloud Drive oder einem verbundenen Speicher."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a .minisbak file from Files, iCloud Drive, or any connected storage."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -307854,6 +308733,12 @@
             "value": "Dosyalar'dan, iCloud Drive'dan veya bağlı herhangi bir depolamadan bir .minisbak dosyası seçin."
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn file .minisbak từ Files, iCloud Drive hoặc bộ nhớ đang nối."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -307915,6 +308800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wählen Sie eine Gruppe mit audiofähigen Modellen für diese Richtung."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a group whose audio-capable models drive this direction."
           }
         },
         "es": {
@@ -308023,6 +308914,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu yönü, ses yeteneği olan modelleri içeren bir grupla yönetin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn nhóm có model hỗ trợ âm thanh để chạy hướng này."
           }
         },
         "zh-Hans": {
@@ -324275,6 +325172,12 @@
             "value": "Neu autorisieren"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Re-authorize"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -324381,6 +325284,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yeniden Yetkilendir"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ủy quyền lại"
           }
         },
         "zh-Hans": {
@@ -325405,6 +326314,12 @@
             "value": "Alles vorlesen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read All Aloud"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -325513,6 +326428,12 @@
             "value": "Tümünü Sesli Oku"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc to tất cả"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -325546,6 +326467,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vorlesen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read Aloud"
           }
         },
         "es": {
@@ -325654,6 +326581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sesli Oku"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc to"
           }
         },
         "zh-Hans": {
@@ -326340,6 +327273,12 @@
             "value": "Auswahl vorlesen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read Selected Aloud"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -326446,6 +327385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Seçimi Sesli Oku"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc to phần đã chọn"
           }
         },
         "zh-Hans": {
@@ -326858,6 +327803,12 @@
             "value": "Von Anfang an vorlesen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read from Start"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -326964,6 +327915,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Baştan Oku"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc từ đầu"
           }
         },
         "zh-Hans": {
@@ -331143,6 +332100,12 @@
             "value": "Erkenne…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recognizing…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -331249,6 +332212,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tanınıyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang nhận diện…"
           }
         },
         "zh-Hans": {
@@ -332155,6 +333124,12 @@
             "value": "Redirect-URI ist ungültig."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redirect URI is invalid."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -332261,6 +333236,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Redirect URI geçersiz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redirect URI không hợp lệ."
           }
         },
         "zh-Hans": {
@@ -332452,6 +333433,12 @@
             "value": "Werkzeuge aktualisieren"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh Tools"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -332558,6 +333545,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Araçları Yenile"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Làm mới công cụ"
           }
         },
         "zh-Hans": {
@@ -344605,6 +345598,12 @@
             "value": "Migrationsfortschritt zurücksetzen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Migration Progress"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -344713,6 +345712,12 @@
             "value": "Taşıma İlerlemesini Sıfırla"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại tiến trình di chuyển"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -344745,6 +345750,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Migrationsfortschritt zurücksetzen?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Migration Progress?"
           }
         },
         "es": {
@@ -344853,6 +345864,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Taşıma ilerlemesi sıfırlansın mı?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại tiến trình di chuyển?"
           }
         },
         "zh-Hans": {
@@ -345044,6 +346061,12 @@
             "value": "Fortschritt zurücksetzen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Progress"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -345150,6 +346173,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "İlerlemeyi Sıfırla"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại tiến trình"
           }
         },
         "zh-Hans": {
@@ -349251,6 +350280,12 @@
             "value": "Wiederherstellung abgeschlossen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Complete"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -349357,6 +350392,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geri Yükleme Tamamlandı"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục hoàn tất"
           }
         },
         "zh-Hans": {
@@ -350106,6 +351147,12 @@
             "value": "Aus Sicherung wiederherstellen…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore from Backup…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -350212,6 +351259,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yedekten Geri Yükle…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục từ bản sao lưu…"
           }
         },
         "zh-Hans": {
@@ -350558,6 +351611,12 @@
             "value": "Diese Sicherung wiederherstellen?"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore this backup?"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -350664,6 +351723,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu yedek geri yüklensin mi?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục bản sao lưu này?"
           }
         },
         "zh-Hans": {
@@ -350855,6 +351920,12 @@
             "value": "Wiederhergestellt"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restored"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -350961,6 +352032,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geri yüklendi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục"
           }
         },
         "zh-Hans": {
@@ -351592,6 +352669,12 @@
             "value": "Beim Wiederherstellen wird eine Sicherung mit deinen vorhandenen Daten zusammengeführt. Nichts wird gelöscht."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restoring merges a backup into your existing data. Nothing is deleted."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -351698,6 +352781,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geri yükleme, yedeği var olan verilerinizle birleştirir. Hiçbir şey silinmez."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục sẽ gộp bản sao lưu vào dữ liệu hiện có. Không xoá gì."
           }
         },
         "zh-Hans": {
@@ -358258,6 +359347,12 @@
             "value": "Zurückgesetzt: %@"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rolled back: %@"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -358364,6 +359459,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geri alındı: %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã hoàn tác: %@"
           }
         },
         "zh-Hans": {
@@ -360846,6 +361947,12 @@
             "value": "${task} in Minis ausführen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run ${task} in Minis"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -360952,6 +362059,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "${task} görevini Minis'te çalıştır"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạy ${task} trong Minis"
           }
         },
         "zh-Hans": {
@@ -365838,6 +366951,12 @@
             "value": "STDIO"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STDIO"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -365941,6 +367060,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STDIO"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "STDIO"
@@ -368069,6 +369194,12 @@
             "value": "In „Dateien“ sichern…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save to Files…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -368175,6 +369306,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Files'a Kaydet…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu vào Files…"
           }
         },
         "zh-Hans": {
@@ -370834,6 +371971,12 @@
             "value": "Scopes (durch Leerzeichen getrennt)"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopes (space-separated)"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -370940,6 +372083,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kapsamlar (boşlukla ayrılmış)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopes (cách nhau bởi dấu cách)"
           }
         },
         "zh-Hans": {
@@ -375622,6 +376771,12 @@
             "value": "${prompt} an ${session} senden"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send ${prompt} to ${session}"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -375730,6 +376885,12 @@
             "value": "${prompt} istemini ${session} oturumuna gönder"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gửi ${prompt} đến ${session}"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -375762,6 +376923,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "${prompt} an Minis senden"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send ${prompt} to Minis"
           }
         },
         "es": {
@@ -375870,6 +377037,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "${prompt} istemini Minis'e gönder"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gửi ${prompt} đến Minis"
           }
         },
         "zh-Hans": {
@@ -383546,6 +384719,12 @@
             "value": "Geteilte Dateien"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shared Files"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -383652,6 +384831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Paylaşılan Dosyalar"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File dùng chung"
           }
         },
         "zh-Hans": {
@@ -384465,6 +385650,12 @@
             "value": "Teilen…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -384571,6 +385762,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Paylaş…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chia sẻ…"
           }
         },
         "zh-Hans": {
@@ -388734,6 +389931,12 @@
             "value": "In „Dateien“ zeigen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Files"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -388840,6 +390043,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dosyalar'da Göster"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiện trong Files"
           }
         },
         "zh-Hans": {
@@ -390736,6 +391945,12 @@
             "value": "Es werden Modelle angezeigt, die Bilder lesen können."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Showing models that can read images."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -390842,6 +392057,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Görsel okuyabilen modeller gösteriliyor."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang hiện các model đọc được ảnh."
           }
         },
         "zh-Hans": {
@@ -394000,6 +395221,12 @@
             "value": "Mit Kimi Code anmelden"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in with Kimi Code"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -394106,6 +395333,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kimi Code ile oturum aç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập bằng Kimi Code"
           }
         },
         "zh-Hans": {
@@ -395073,6 +396306,12 @@
             "value": "Mit deinem Kimi-Code-/Coding-Plan-Abo anmelden"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in with your Kimi Code / Coding Plan subscription"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -395181,6 +396420,12 @@
             "value": "Kimi Code / Coding Plan aboneliğinizle oturum açın"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập bằng gói Kimi Code / Coding Plan của bạn"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -395214,6 +396459,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mit deinem Kimi-Code-/Coding-Plan-Abo anmelden."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in with your Kimi Code / Coding Plan subscription."
           }
         },
         "es": {
@@ -395322,6 +396573,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kimi Code / Coding Plan aboneliğinizle oturum açın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập bằng gói Kimi Code / Coding Plan của bạn."
           }
         },
         "zh-Hans": {
@@ -397024,6 +398281,12 @@
             "value": "Bei Kimi Code angemeldet"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed in to Kimi Code"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -397130,6 +398393,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kimi Code'da oturum açıldı"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã đăng nhập Kimi Code"
           }
         },
         "zh-Hans": {
@@ -406785,6 +408054,12 @@
             "value": "State-Abweichung im OAuth-Callback."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "State mismatch in the OAuth callback."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -406891,6 +408166,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "OAuth geri çağrısında state uyuşmazlığı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trạng thái trong callback OAuth không khớp."
           }
         },
         "zh-Hans": {
@@ -410563,7 +411844,21 @@
       }
     },
     "Stop sub agents": {
-      "comment": "VoiceOver label for the stop button while only background sub agents are running"
+      "comment": "VoiceOver label for the stop button while only background sub agents are running",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop sub agents"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dừng các sub agent"
+          }
+        }
+      }
     },
     "Stop the task running here?": {
       "extractionState": "manual",
@@ -418243,6 +419538,12 @@
             "value": "System / Standard"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System / Default"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -418349,6 +419650,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sistem / Varsayılan"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hệ thống / Mặc định"
           }
         },
         "zh-Hans": {
@@ -422188,6 +423495,12 @@
             "value": "Zum Fortfahren aufs Mikrofon tippen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap mic to continue"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -422294,6 +423607,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sürdürmek için mikrofona dokunun"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm mic để tiếp tục"
           }
         },
         "zh-Hans": {
@@ -423110,6 +424429,12 @@
             "value": "Zum Sprechen tippen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to speak"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -423218,6 +424543,12 @@
             "value": "Konuşmak için dokunun"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm để nói"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -423252,6 +424583,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zum Transkribieren tippen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to transcribe"
           }
         },
         "es": {
@@ -423360,6 +424697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deşifre için dokunun"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm để chuyển thành chữ"
           }
         },
         "zh-Hans": {
@@ -423552,6 +424895,12 @@
             "value": "Zum Anzeigen tippen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to view"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -423658,6 +425007,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Görüntülemek için dokun"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm để xem"
           }
         },
         "zh-Hans": {
@@ -441207,6 +442562,12 @@
             "value": "Die Terminal-Engine läuft noch nicht. Öffne einmal einen Chat oder das Terminal und versuche es erneut."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The terminal engine isn't running yet. Open a chat or the terminal once, then retry."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -441313,6 +442674,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Terminal motoru henüz çalışmıyor. Bir sohbeti ya da terminali bir kez açıp yeniden deneyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cỗ máy terminal chưa chạy. Mở một cuộc trò chuyện hoặc terminal một lần, rồi thử lại."
           }
         },
         "zh-Hans": {
@@ -446099,6 +447466,12 @@
             "value": "Diese Sicherung ist verschlüsselt. Ohne ihre Passphrase kann sie nicht geöffnet werden."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This backup is encrypted. Without its passphrase it cannot be opened."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -446205,6 +447578,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu yedek şifrelenmiş. Parolası olmadan açılamaz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản sao lưu này đã mã hoá. Không có cụm mật khẩu thì không thể mở."
           }
         },
         "zh-Hans": {
@@ -449098,6 +450477,12 @@
             "value": "Diese Gruppe beschreibt Bilder für Modelle, die sie nicht sehen können — es werden nur Modelle mit Bildeingabe aufgeführt."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This group describes images for models that cannot see them — only models that accept image input are listed."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -449204,6 +450589,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu grup, görselleri göremeyen modeller için onları betimler — yalnızca görsel girişi kabul eden modeller listelenir."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhóm này mô tả ảnh cho các model không nhìn được — chỉ hiện model nhận đầu vào ảnh."
           }
         },
         "zh-Hans": {
@@ -462194,6 +463585,12 @@
             "value": "Token-Endpunkt (https://…/token)"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Endpoint (https://…/token)"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -462302,6 +463699,12 @@
             "value": "Token Uç Noktası (https://…/token)"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Endpoint (https://…/token)"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -462335,6 +463738,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Der Token-Endpunkt muss eine gültige https-URL sein."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Endpoint must be a valid https URL."
           }
         },
         "es": {
@@ -462443,6 +463852,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Token Uç Noktası geçerli bir https URL'si olmalı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Endpoint phải là URL https hợp lệ."
           }
         },
         "zh-Hans": {
@@ -462663,6 +464078,12 @@
             "value": "Der Token-Endpunkt hat kein access_token zurückgegeben."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token endpoint returned no access_token."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -462771,6 +464192,12 @@
             "value": "Token uç noktası access_token döndürmedi."
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token endpoint không trả access_token."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -462803,6 +464230,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Token-Austausch fehlgeschlagen: %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token exchange failed: %@"
           }
         },
         "es": {
@@ -462911,6 +464344,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Token değişimi başarısız: %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trao đổi token thất bại: %@"
           }
         },
         "zh-Hans": {
@@ -464666,6 +466105,12 @@
             "value": "Werkzeuge"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -464772,6 +466217,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Araçlar"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Công cụ"
           }
         },
         "zh-Hans": {
@@ -471868,6 +473319,12 @@
             "value": "Unerwartete CLI-Ausgabe (kein JSON-Ergebnis). Prüfe die Verbindung des Servers."
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unexpected CLI output (no JSON result). Check the server's connectivity."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -471974,6 +473431,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Beklenmeyen CLI çıktısı (JSON sonucu yok). Sunucunun bağlantısını denetleyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đầu ra CLI bất thường (không có JSON). Kiểm tra kết nối máy chủ."
           }
         },
         "zh-Hans": {
@@ -474611,6 +476074,12 @@
             "value": "Nicht lesbar"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unreadable"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -474717,6 +476186,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Okunamıyor"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được"
           }
         },
         "zh-Hans": {
@@ -477169,6 +478644,12 @@
             "value": "Aktualisiert"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updated"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -477275,6 +478756,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Güncellendi"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã cập nhật"
           }
         },
         "zh-Hans": {
@@ -482610,6 +484097,12 @@
             "value": "Konfigurierte Gruppe verwenden, sonst Offline-System"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the configured group, else offline System"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -482716,6 +484209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yapılandırılan grubu kullan, yoksa çevrimdışı Sistem"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng nhóm đã cấu hình, nếu không thì System ngoại tuyến"
           }
         },
         "zh-Hans": {
@@ -490562,6 +492061,12 @@
             "value": "Sprachkorrekturen"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice Corrections"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -490668,6 +492173,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ses Düzeltmeleri"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sửa lỗi giọng nói"
           }
         },
         "zh-Hans": {
@@ -493549,6 +495060,12 @@
             "value": "Warte auf Autorisierung…"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for authorization…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -493655,6 +495172,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yetkilendirme bekleniyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ ủy quyền…"
           }
         },
         "zh-Hans": {
@@ -504521,6 +506044,12 @@
             "value": "Xiaomi MiMo"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xiaomi MiMo"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -504629,6 +506158,12 @@
             "value": "Xiaomi MiMo"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xiaomi MiMo"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -504662,6 +506197,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ja"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes"
           }
         },
         "es": {
@@ -504770,6 +506311,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Evet"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có"
           }
         },
         "zh-Hans": {
@@ -509509,6 +511056,12 @@
             "value": "Audio"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "audio"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -509615,6 +511168,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ses"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "audio"
           }
         },
         "zh-Hans": {
@@ -512515,7 +514074,22 @@
         }
       }
     },
-    "https://…": {},
+    "https://…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://…"
+          }
+        }
+      }
+    },
     "iCloud Backup": {
       "extractionState": "stale",
       "localizations": {
@@ -514022,6 +515596,12 @@
             "value": "iFlytek (Xunfei)"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iFlytek (Xunfei)"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -514125,6 +515705,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iFlytek (Xunfei)"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "iFlytek (Xunfei)"
@@ -515072,6 +516658,12 @@
             "value": "Bild"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "image"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -515178,6 +516770,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "görsel"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "image"
           }
         },
         "zh-Hans": {
@@ -517028,6 +518626,12 @@
             "value": "nicht installiert"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "not installed"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -517136,6 +518740,12 @@
             "value": "kurulu değil"
           }
         },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chưa cài"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
@@ -517230,6 +518840,12 @@
           }
         },
         "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "npx"
+          }
+        },
+        "en": {
           "stringUnit": {
             "state": "translated",
             "value": "npx"
@@ -517338,6 +518954,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "npx"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "npx"
@@ -518931,8 +520553,38 @@
         }
       }
     },
-    "session": {},
-    "sessions": {},
+    "session": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "session"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "session"
+          }
+        }
+      }
+    },
+    "sessions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sessions"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "session"
+          }
+        }
+      }
+    },
     "settings_memory_global_enabled": {
       "extractionState": "stale",
       "localizations": {
@@ -521041,6 +522693,12 @@
             "value": "nicht verfügbar"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unavailable"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -521147,6 +522805,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "kullanılamıyor"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "không khả dụng"
           }
         },
         "zh-Hans": {
@@ -522108,6 +523772,12 @@
             "value": "Video"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "video"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -522211,6 +523881,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "video"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "video"
@@ -523633,6 +525309,12 @@
             "value": "„%@“ existiert bereits"
           }
         },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” already exists"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -523739,6 +525421,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "“%@” zaten var"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” đã tồn tại"
           }
         },
         "zh-Hans": {
