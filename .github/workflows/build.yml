@@ -29,6 +29,23 @@ jobs:
           cd app && git fetch --unshallow || true
           cd ..
 
+      - name: Register vi in knownRegions
+        run: |
+          cd app
+          python3 - <<'PY'
+          import re
+          p = 'src/ios/Minis.xcodeproj/project.pbxproj'
+          s = open(p).read()
+          m = re.search(r'knownRegions = \(\n(.*?)\);', s, re.S)
+          block = m.group(0)
+          if '"vi"' not in block and '\n\t\t\t\tvi,' not in block:
+              nb = block.replace('en,\n', 'en,\n\t\t\t\tvi,\n', 1)
+              s = s.replace(block, nb, 1)
+              open(p, 'w').write(s)
+              print('vi REGISTERED')
+          else:
+              print('vi already registered')
+          PY
       - name: Apply feature patch (tolerant per-file)
         run: python3 apply_patch.py
 
