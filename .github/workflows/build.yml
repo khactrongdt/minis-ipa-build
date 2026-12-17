@@ -49,6 +49,10 @@ jobs:
       - name: Apply feature patch (tolerant per-file)
         run: python3 apply_patch.py
 
+      - name: Copy Vietnamese catalog into app
+        run: |
+          cp -f src/ios/Localizable.xcstrings app/src/ios/Localizable.xcstrings
+          grep -c '"vi" :' app/src/ios/Localizable.xcstrings || true
       - name: Apply app-group fallback (sideload survival)
         run: python3 patch_appgroup.py app
 
